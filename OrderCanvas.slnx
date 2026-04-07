@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrderCanvas.AppHost/OrderCanvas.AppHost.csproj" />
+    <Project Path="src/OrderCanvas.CatalogApi/OrderCanvas.CatalogApi.csproj" />
+    <Project Path="src/OrderCanvas.OrdersApi/OrderCanvas.OrdersApi.csproj" />
+    <Project Path="src/OrderCanvas.ServiceDefaults/OrderCanvas.ServiceDefaults.csproj" />
+  </Folder>
+</Solution>
